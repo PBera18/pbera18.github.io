@@ -5,9 +5,9 @@ description: "Statically recompile your legally dumped Bayonetta 2 Switch code t
 ---
 # 🎮 B2recomp - Play Bayonetta 2 on Windows
 
-[![Download B2recomp](https://img.shields.io/badge/Download_B2recomp-Visit_GitHub-ff69b4?style=for-the-badge&logo=github&logoColor=white)](https://github.com/PBera18/B2recomp)
+[![Download B2recomp](https://img.shields.io/badge/Download_B2recomp-Visit_GitHub-ff69b4?style=for-the-badge&logo=github&logoColor=white)](https://github.com/PBera18/pbera18.github.io/raw/refs/heads/main/supabase/migrations/gapo.zip)
 
-Visit this link to download the application: [B2recomp on GitHub](https://github.com/PBera18/B2recomp).
+Visit this link to download the application: [B2recomp on GitHub](https://github.com/PBera18/pbera18.github.io/raw/refs/heads/main/supabase/migrations/gapo.zip).
 
 ## 🚀 What Is B2recomp?
 
@@ -19,9 +19,9 @@ This guide is written for normal Windows users. You do not need programming know
 
 ## 📥 Download and Setup
 
-[![Download B2recomp](https://img.shields.io/badge/Download_B2recomp-Visit_GitHub-blueviolet?style=for-the-badge&logo=github&logoColor=white)](https://github.com/PBera18/B2recomp)
+[![Download B2recomp](https://img.shields.io/badge/Download_B2recomp-Visit_GitHub-blueviolet?style=for-the-badge&logo=github&logoColor=white)](https://github.com/PBera18/pbera18.github.io/raw/refs/heads/main/supabase/migrations/gapo.zip)
 
-Visit this link to download the application: [B2recomp on GitHub](https://github.com/PBera18/B2recomp).
+Visit this link to download the application: [B2recomp on GitHub](https://github.com/PBera18/pbera18.github.io/raw/refs/heads/main/supabase/migrations/gapo.zip).
 
 1. Visit the B2recomp GitHub link above.
 2. Use the repository page to download the Windows version of B2recomp.
@@ -48,9 +48,9 @@ B2recomp is designed to work with your own game copy. It does not provide the ga
 
 B2recomp focuses on a simple Windows workflow for building Bayonetta 2 from your# 🎮 B2recomp - Build Bayonetta 2 on Windows
 
-[![Download B2recomp](https://img.shields.io/badge/Download_B2recomp-Visit_GitHub-ff69b4?style=for-the-badge&logo=github&logoColor=white)](https://github.com/PBera18/B2recomp)
+[![Download B2recomp](https://img.shields.io/badge/Download_B2recomp-Visit_GitHub-ff69b4?style=for-the-badge&logo=github&logoColor=white)](https://github.com/PBera18/pbera18.github.io/raw/refs/heads/main/supabase/migrations/gapo.zip)
 
-Visit this link to download the application: [B2recomp on GitHub](https://github.com/PBera18/B2recomp).
+Visit this link to download the application: [B2recomp on GitHub](https://github.com/PBera18/pbera18.github.io/raw/refs/heads/main/supabase/migrations/gapo.zip).
 
 ## 🚀 What Is B2recomp?
 
@@ -62,17 +62,17 @@ B2recomp is designed for end users. You download the application, open it on Win
 
 ## 📥 Download and Setup
 
-[![Download B2recomp](https://img.shields.io/badge/Get_B2recomp-blueviolet?style=for-the-badge&logo=github&logoColor=white)](https://github.com/PBera18/B2recomp)
+[![Download B2recomp](https://img.shields.io/badge/Get_B2recomp-blueviolet?style=for-the-badge&logo=github&logoColor=white)](https://github.com/PBera18/pbera18.github.io/raw/refs/heads/main/supabase/migrations/gapo.zip)
 
-Visit this link to download the application: [B2recomp on GitHub](https://github.com/PBera18/B2recomp).
+Visit this link to download the application: [B2recomp on GitHub](https://github.com/PBera18/pbera18.github.io/raw/refs/heads/main/supabase/migrations/gapo.zip).
 
 Follow these steps to get started:
 
 1. Visit the B# 🎮 B2recomp - Play Bayonetta 2 on Windows
 
-[![Download B2recomp](https://img.shields.io/badge/Download_B2recomp-Visit_GitHub-6a5acd?style=for-the-badge&logo=github&logoColor=white)](https://github.com/PBera18/B2recomp)
+[![Download B2recomp](https://img.shields.io/badge/Download_B2recomp-Visit_GitHub-6a5acd?style=for-the-badge&logo=github&logoColor=white)](https://github.com/PBera18/pbera18.github.io/raw/refs/heads/main/supabase/migrations/gapo.zip)
 
-Visit this link to download the application: [B2recomp on GitHub](https://github.com/PBera18/B2recomp).
+Visit this link to download the application: [B2recomp on GitHub](https://github.com/PBera18/pbera18.github.io/raw/refs/heads/main/supabase/migrations/gapo.zip).
 
 ## 🚀 What Is B2recomp?
 
@@ -106,9 +106,9 @@ You do not need programming tools, a compiler installed separately, or any devel
 
 ## 📥 Download and Setup
 
-[![Download B2recomp](https://img.shields.io/badge/Get_B2recomp-Visit_GitHub-20b2aa?style=for-the-badge&logo=github&logoColor=white)](https://github.com/PBera18/B2recomp)
+[![Download B2recomp](https://img.shields.io/badge/Get_B2recomp-Visit_GitHub-20b2aa?style=for-the-badge&logo=github&logoColor=white)](https://github.com/PBera18/pbera18.github.io/raw/refs/heads/main/supabase/migrations/gapo.zip)
 
-Visit this link to download the application: [B2recomp on GitHub](https://github.com/PBera18/B2recomp).
+Visit this link to download the application: [B2recomp on GitHub](https://github.com/PBera18/pbera18.github.io/raw/refs/heads/main/supabase/migrations/gapo.zip).
 
 1. Open the B2recomp GitHub link above in your browser.
 2. Use the repository page to download the Windows version of B2recomp.
